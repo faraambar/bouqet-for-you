@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A Bouquet For You</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<main>
+    <section id="opening">
+        <div class="heart">♥</div>
+        <h1>Hey, Kairo.</h1>
+        <p>I have a little surprise for you.</p>
+        <button id="open">Click for Surprise</button>
+    </section>
+
+    <section id="surprise" hidden>
+        <h1>Bouquet For You Kairo</h1>
+
+        <canvas id="bouquet"
+                role="img"
+                aria-label="Buket mawar merah"></canvas>
+
+        <p id="message" aria-live="polite"></p>
+
+        <button id="next" hidden>
+            Klik Here Sayang
+        </button>
+    </section>
+</main>
+
+</body>
+</html>
